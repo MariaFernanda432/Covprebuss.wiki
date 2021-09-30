@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/19gDpZkdHwgaIE5zxh02yHVsp81Km-iv7/edit
+https://postimg.cc/gallery/NByQ29H
