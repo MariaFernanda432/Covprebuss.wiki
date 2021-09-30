@@ -1,1 +1,1 @@
-![Diagrama espina de pescado](https://docs.google.com/document/d/1ZxvlK_pawO2Y_Y_J2SvhrsAwsNqt-1cL/edit?usp=sharing&ouid=112041389783819728192&rtpof=true&sd=true)Welcome to the Covprebuss wiki!
+[Diagrama](file:///C:/Users/Usuario/Downloads/Diagrama%20espina%20de%20pescado.docx%20(1).pdf)![Diagrama espina de pescado]
